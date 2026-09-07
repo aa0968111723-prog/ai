@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 2567,
+      "bodyTextHash": "85d45ad0d415df70833851009aeb110a4decb293ae73e56d2de52fcf2c06a554",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID · RESEARCH 定位 首頁 研究室 執行 圖譜 記憶腦 多模態 觀測台 重播 對齊 教學 總藍",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 2515,
+      "bodyTextHash": "c3198f098a3226eb8bd41fe90137118d2f58a68f03de93f332c5aa26ecff2ddf",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID VISUAL AGENT RESEARCH STUDIO 澄鏡 LUCID · 把代理的思考打開來看",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8081/replay",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 618,
+      "bodyTextHash": "c1dcbc1fcd8fa94baac17c32ab3eed924a0d807e638e41a6710e03ffbdc46549",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID · RESEARCH 定位 首頁 研究室 執行 模擬 底層邏輯 事件總線 圖譜 記憶腦 多模態 觀測",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/replay-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 552,
+      "bodyTextHash": "33227aacaeb34490ea88be7c747adc74c171c1b419d064adaae37303445a1378",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID 重播 / 分叉 / 除錯 重看當時怎麼做，從那一步改路線 先重播失敗軌：衝突被綜合、空箱變綠燈、記憶",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/replay-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/replay-built.json"
+}

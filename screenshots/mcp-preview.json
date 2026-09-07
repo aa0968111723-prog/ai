@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/observatory",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 710,
+      "bodyTextHash": "aeca90fab848feaf06ccc556aede3077338b03a3404cd172fb2e42ab5980fa57",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID · RESEARCH 定位 首頁 研究室 執行 模擬 底層邏輯 事件總線 圖譜 記憶腦 多模態 觀測",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/mcp-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 647,
+      "bodyTextHash": "e34e242ab0f21e5b0952b78b0b6e45c26898b3ddd29700efce5f44baa9647ed8",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID MCP / 工具觀測台 代理的手腳與插座 工具是手腳，MCP 是接外部設備的標準插座。模型會想；手腳",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/mcp-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/mcp-preview.json"
+}

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8081/multimodal",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 457,
+      "bodyTextHash": "dafe664b9cdfbb9096e6c275f622b8bc76a4962d329ca9757a7d2c3c156a7ae4",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID · RESEARCH 定位 首頁 研究室 執行 模擬 底層邏輯 事件總線 圖譜 記憶腦 多模態 觀測",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/mm-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 394,
+      "bodyTextHash": "44b1e04fd3d79662f6ac32ddd833efd71c22dc6cccfa131d982961edf88116d2",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID 多模態研究室 它看見、聽見、讀到的同一秒 柏能拍了一頁、說了一段話、丟了一份 PDF。下面不是附件圖",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/mm-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/mm-built.json"
+}

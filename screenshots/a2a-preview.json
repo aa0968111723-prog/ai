@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/graph",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 312,
+      "bodyTextHash": "1b7e3c4fb8925a7c70634c4ba6471734eee70b5405a2722cc8dcd7166764393f",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID · RESEARCH 定位 首頁 研究室 執行 模擬 底層邏輯 事件總線 圖譜 記憶腦 多模態 觀測",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/a2a-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 249,
+      "bodyTextHash": "4d69a327ee6c4d856af4c863d9b76edded15ea51b545ff9601fa11493938f254",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID 多代理協作 誰在做、誰交給誰 主代理編排，研究與設計分開看同一條條款，驗證負責把衝突舉起來，安全審查",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/a2a-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/a2a-preview.json"
+}

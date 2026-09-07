@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8081/teach",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 449,
+      "bodyTextHash": "2164aa3d94ec1b20063517bf839e3789babf9f49e7006c3b103d4608a34b7198",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID · RESEARCH 定位 首頁 研究室 執行 模擬 底層邏輯 事件總線 圖譜 記憶腦 多模態 觀測",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/teach-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 383,
+      "bodyTextHash": "13fb981db79523ec9fe69bf5214d910727251255f88e7cfd7e3ce66329f3affc",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID 教學模式 帶外行走完一次，而不是先發名詞表 讓夥伴看見：代理不是魔法；模型、工具、記憶、人類不一樣；",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/teach-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/teach-built.json"
+}

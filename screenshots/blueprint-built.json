@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8081/blueprint",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 3459,
+      "bodyTextHash": "f21420dd6845958fec5c7697dba2b420f4a1be91ab3eea81dbcc6ad63d8a9c58",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID · RESEARCH 定位 首頁 研究室 執行 模擬 底層邏輯 事件總線 圖譜 記憶腦 多模態 觀測",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/blueprint-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 3393,
+      "bodyTextHash": "1ff1cdb39f24b99dc10e6473817bb193ae14ce9ee0dee07ac8f0627961eedb91",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID 產品總藍圖 鎖定主題，再談怎麼落地 過程可視化，不是聊天。定位與可實作的技術計畫放在同一頁，避免架構",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/blueprint-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/blueprint-built.json"
+}

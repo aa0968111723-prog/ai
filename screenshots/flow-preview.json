@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/flow",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 425,
+      "bodyTextHash": "00d0d3891188a7c1e4237e7ee14c2a86b186312657a5af8ff426babfc7e9590a",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID · RESEARCH 定位 首頁 研究室 執行 模擬 底層邏輯 事件總線 圖譜 記憶腦 多模態 觀測",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/flow-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 362,
+      "bodyTextHash": "92b959ba07c07dea0dfe326fbb7530d6a5bbc29cccb04107e4ddfcbba7f20797",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID 執行模擬 九站流程 同一條合約審查，用標準九站走一遍。讓外行看見它正在做什麼，而不是一串聊天氣泡。 ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/flow-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/flow-preview.json"
+}

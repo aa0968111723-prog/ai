@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/hitl",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 421,
+      "bodyTextHash": "996a500bf81dedbd3b05ec7b8ce9fbe761f9532f46a19b99d9534dc22463b1b8",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID · RESEARCH 定位 首頁 研究室 執行 模擬 底層邏輯 事件總線 圖譜 記憶腦 多模態 觀測",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/hitl-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 355,
+      "bodyTextHash": "be0ecb8d2a1998727bd54da0b3f5a19a81f9767d568219f242d0b3ffbaa7237b",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID 人類介入 何時該停下來問你 代理不是每一步都自動做。碰到硬約束、高風險、低置信度或沒有權限，執行必須",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/hitl-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/hitl-preview.json"
+}

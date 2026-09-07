@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/bus",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 2337,
+      "bodyTextHash": "6d344ed1f0aa43203aa996f866a3e7de40c6d941b372283e63ccdf3d4f6346e7",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID · RESEARCH 定位 首頁 研究室 執行 底層邏輯 事件總線 圖譜 記憶腦 多模態 觀測台 重",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/bus-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "澄鏡 Lucid",
+      "hasCanvas": false,
+      "bodyTextLen": 1853,
+      "bodyTextHash": "d9fa35fa7ebebf387be3240f55ff0d4158c6d5ce572e3494180f8e35b082901c",
+      "bodyTextPrefix": "跳到內容 澄鏡 LUCID LUCID.EVENTS/1 統一事件模型 任何代理 runtime 只要吐出同一套信封，澄鏡就能觀",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/bus-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/bus-preview.json"
+}
