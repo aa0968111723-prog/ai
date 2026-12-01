@@ -170,6 +170,8 @@ export default defineConfig(({ command, isPreview }) => ({
     ...(command === "build" || isPreview
       ? [
           nitro({
+            // Bundle tslib into the function (traced node_modules is dropped on Vercel → ERR_MODULE_NOT_FOUND).
+            noExternals: ["tslib"],
             preset: "vercel",
             // Auto-registers server/middleware/* (the PWA install page +
             // manifest + head-tag middleware). Nitro v3 defaults serverDir to
